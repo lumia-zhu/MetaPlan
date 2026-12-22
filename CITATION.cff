@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using this software in research."
+type: software
+title: MetaPlan
+version: "0.1.0"
+license: MIT
+authors:
+  - family-names: Zhu
+    given-names: Zihao
+preferred-citation:
+  type: conference-paper
+  title: "MetaPlan: GenAI Scaffolding as Metacognitive Support in Task Management for University Students with ADHD"
+  authors:
+    - family-names: Zhu
+      given-names: Zihao
+    - family-names: Zhang
+      given-names: Xiaoyu
+    - family-names: Xu
+      given-names: Yu
+    - family-names: Luo
+      given-names: Yuhan
+  year: 2027
+  collection-title: "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems"
+  doi: "10.1145/3856830.3876331"
+  url: "https://arxiv.org/abs/2612.33599"
