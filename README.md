@@ -4,7 +4,7 @@
 
 Zihao Zhu, Xiaoyu Zhang, Yu Xu, Yuhan Luo · City University of Hong Kong
 
-[Paper on arXiv](https://arxiv.org/abs/2612.33599) · [ACM DOI](https://doi.org/10.1145/3856830.3876331) · [Design and prompts](docs/design.md) · [Privacy](docs/privacy.md) · [Cite](#citation)
+[Project Page](https://lumia-zhu.github.io/projects/chi2027-metaplan/) · [Paper on arXiv](https://arxiv.org/abs/2612.33599) · [ACM DOI](https://doi.org/10.1145/3856830.3876331) · [Design and prompts](docs/design.md) · [Privacy](docs/privacy.md) · [Cite](#citation)
 
 MetaPlan is a Windows desktop research prototype. A student might start with “read the paper,” choose a first action, pause when they get stuck, then return to their activity timeline to reflect on what helped. At each stage, the student decides what to try.
 
